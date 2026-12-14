@@ -1,8 +1,8 @@
 pipeline {
     agent any
     tools {
-        maven 'Maven3'
-        jdk 'JDK17'
+        maven 'Maven-3.10'
+        jdk 'jdk-17'
     }
     stages {
         stage('Checkout') {
