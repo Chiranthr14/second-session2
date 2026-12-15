@@ -8,4 +8,13 @@ public class Calci {
         }
         return a / b;
     }
+
+    public static void main(String[] args) {
+        Calci c = new Calci();
+        System.out.println("Simple Calculator");
+        System.out.println("10 + 5 = " + c.add(10, 5));
+        System.out.println("10 - 5 = " + c.sub(10, 5));
+        System.out.println("10 * 5 = " + c.mul(10, 5));
+        System.out.println("10 / 5 = " + c.div(10, 5));
+    }
 }
